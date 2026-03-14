@@ -1,0 +1,60 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #2c5e3b;
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+#searchBar {
+    padding: 10px;
+    width: 80%;
+    max-width: 400px;
+    border-radius: 20px;
+    border: none;
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+#dino-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+    gap: 20px;
+}
+
+.dino-card {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    width: 300px;
+    padding: 20px;
+    transition: transform 0.2s;
+}
+
+.dino-card:hover {
+    transform: translateY(-5px);
+}
+
+.dino-card h2 {
+    color: #2c5e3b;
+    margin-top: 0;
+}
+
+.tag {
+    display: inline-block;
+    background-color: #eee;
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 12px;
+    margin-right: 5px;
+    font-weight: bold;
+}
